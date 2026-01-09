@@ -1,0 +1,13 @@
+git clone https://github.com/tu-usuario/frontend-cognitivo.git
+git clone https://github.com/tu-usuario/backend-cognitivo.git
+cd backend-cognitivo
+npm installDATABASE_URL=postgresql://usuario:pass@host:port/dbname
+JWT_SECRET=clave_super_secreta
+MAIL_API_KEY=apikey_resend
+MAIL_FROM=test@midominio.com
+AWS_ACCESS_KEY_ID=xxx
+AWS_SECRET_ACCESS_KEY=xxx
+AWS_BUCKET_NAME=mi-bucket
+BCV_API_URL=https://api-bcv.example.comnpx prisma migrate deploynpm run start:devcd frontend-cognitivo
+npm installNEXT_PUBLIC_API_URL=https://api.midominio.com
+NEXT_PUBLIC_BCV_API=https://api-bcv.example.comnpm run devconst montoBs = 1 * tasaBCV; // 1 USD
